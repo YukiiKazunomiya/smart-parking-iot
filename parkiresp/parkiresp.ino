@@ -1,6 +1,6 @@
-#define BLYNK_TEMPLATE_ID   "TMPL6tKOF1dPA"
-#define BLYNK_TEMPLATE_NAME "parkir pintar"
-#define BLYNK_AUTH_TOKEN    "yU5M8xGMeEbjyF9oP5SPGO-JrvICF7hA"
+#define BLYNK_TEMPLATE_ID   ""
+#define BLYNK_TEMPLATE_NAME ""
+#define BLYNK_AUTH_TOKEN    ""
 
 #include <ESP8266WiFi.h>
 #include <BlynkSimpleEsp8266.h>
